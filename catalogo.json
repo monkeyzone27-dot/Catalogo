@@ -1,7 +1,7 @@
 {
- "rev": 1,
+ "rev": 2,
  "settings": {
-  "name": "Produtos e preços de exemplo",
+  "name": "Monkey Carts",
   "subtitle": "Produtos disponíveis"
  },
  "items": [
